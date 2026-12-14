@@ -1,1 +1,0 @@
-self.addEventListener('install',e=>self.skipWaiting());self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));self.addEventListener('fetch',e=>{if(new URL(e.request.url).origin===location.origin&&e.request.mode==='navigate')e.respondWith(fetch(e.request).catch(()=>new Response('اتصال اینترنت لازم است',{headers:{'Content-Type':'text/plain; charset=utf-8'}})))})
